@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ping Tang | Personal Website</title>
+  <style>
+    :root {
+      --text: #1f2937;
+      --heading: #111827;
+      --muted: #4b5563;
+      --line: #d1d5db;
+      --line-strong: #9ca3af;
+      --bg-soft: #f8fafc;
+      --accent: #1f2937;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background: #ffffff;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 42px 24px 64px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line-strong);
+      padding-bottom: 28px;
+      margin-bottom: 22px;
+    }
+
+    .header-grid {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .photo {
+      width: 100%;
+      max-width: 220px;
+      border: 1px solid var(--line);
+      display: block;
+      background: #fff;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.6rem;
+      font-weight: 600;
+      color: var(--heading);
+      letter-spacing: 0.01em;
+    }
+
+    .subtitle {
+      margin-top: 8px;
+      font-size: 1.1rem;
+      color: var(--heading);
+    }
+
+    .contact {
+      margin-top: 14px;
+      font-size: 1rem;
+      color: var(--muted);
+    }
+
+    .contact div { margin-bottom: 2px; }
+
+    .buttons {
+      margin-top: 18px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 1px solid #6b7280;
+      color: #1f2937;
+      text-decoration: none;
+      font-size: 0.96rem;
+      background: #ffffff;
+    }
+
+    .button:hover {
+      background: var(--bg-soft);
+    }
+
+    nav {
+      border-bottom: 1px solid var(--line);
+      padding: 14px 0;
+      margin-bottom: 26px;
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      color: #374151;
+      text-decoration: none;
+      margin-right: 18px;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    section {
+      border-top: 1px solid var(--line);
+      padding-top: 28px;
+      margin-top: 28px;
+    }
+
+    section:first-of-type {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 0;
+    }
+
+    h2 {
+      font-size: 1.7rem;
+      font-weight: 600;
+      margin: 0 0 14px;
+      color: var(--heading);
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      margin: 0 0 8px;
+      color: var(--heading);
+    }
+
+    p { margin: 0 0 12px; }
+
+    ul, ol {
+      margin: 10px 0 0 24px;
+      padding: 0;
+    }
+
+    li { margin-bottom: 14px; }
+
+    .subsection { margin-bottom: 22px; }
+    .italic { font-style: italic; }
+
+    .note {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 760px) {
+      .header-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .photo {
+        max-width: 180px;
+      }
+
+      h1 { font-size: 2.1rem; }
+      h2 { font-size: 1.45rem; }
+
+      .container {
+        padding: 28px 18px 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-grid">
+        <div>
+          <img class="photo" src="Ping_Tang_Headshot.png" alt="Portrait of Ping Tang" />
+        </div>
+        <div>
+          <h1>Ping Tang</h1>
+          <div class="subtitle">Assistant Professor of Computer Information Systems</div>
+          <div class="subtitle">Bentley University</div>
+          <div class="contact">
+            <div>Email: PTang@Bentley.edu</div>
+            <div>Address: 175 Forest Street, Waltham, Massachusetts</div>
+          </div>
+          <div class="buttons">
+            <a class="button" href="Ping_Tang_CV.pdf" download>Download CV</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav>
+      <a href="#biography">Biography</a>
+      <a href="#research-interests">Research Interests</a>
+      <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
+      <a href="#papers-under-review">Papers Under Review</a>
+      <a href="#work-in-progress">Work in Progress</a>
+      <a href="#presentations">Conference Presentations</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#service">Service</a>
+      <a href="#skills">Programming Skills</a>
+    </nav>
+
+    <section id="biography">
+      <h2>Biography</h2>
+      <p>
+        Ping Tang is an Assistant Professor of Computer Information Systems at Bentley University. She received her Ph.D. in Management Science with a concentration in Information Systems from the Naveen Jindal School of Management at the University of Texas at Dallas. Her research focuses on omnichannel retailing, digital platforms, AI impact, and e-commerce, and employs methodologies including game theory, machine learning, text mining, and econometrics.
+      </p>
+    </section>
+
+    <section id="research-interests">
+      <h2>Research Interests</h2>
+      <p><strong>Topics:</strong> Omnichannel Retailing, Digital Platforms, AI Impact, E-commerce</p>
+      <p><strong>Methodologies:</strong> Game Theory, Machine Learning, Text Mining, Econometrics</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>
+          <strong>University of Texas at Dallas, Naveen Jindal School of Management</strong><br />
+          Ph.D., Management Science, Information Systems Concentration, 2018–2023
+        </li>
+        <li>
+          <strong>South China University of Technology</strong><br />
+          M.S., Operations Management, 2014–2017
+        </li>
+        <li>
+          <strong>South China University of Technology</strong><br />
+          B.S., Applied Mathematics, 2010–2014
+        </li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <ol>
+        <li>
+          Ping Tang, Jianqing Chen, Srinivasan Raghunathan (2023). <span class="italic">Physical Stores as Warehouses for Online Channels: Implications for Channel Choices under Competition</span>. Information Systems Research 34(4), 1554–1581.
+        </li>
+        <li>
+          Ping Tang, Jianqing Chen, Srinivasan Raghunathan (2026). <span class="italic">Buy Online, Pickup or Deliver from Store Options: Why Would an Online Retail Platform with Third-Party Sellers Offer Them?</span>. Information Systems Research, forthcoming.
+        </li>
+      </ol>
+    </section>
+
+    <section id="papers-under-review">
+      <h2>Papers Under Review</h2>
+      <ol>
+        <li>
+          Ping Tang, Amit Mehra, Prasenjit Mandal. <span class="italic">The Double-Edged Sword of Consumer Showrooming For An Omnichannel Retailer</span>. 2nd Round Review at Information Systems Research.
+        </li>
+        <li>
+          Ping Tang, Rajiv Garg, Anuj Kumar, Amit Mehra. <span class="italic">Store Assortment 2.0: A Comprehensive Retail Analytics Framework to Identify (Non)-Digital Products</span>. Under Review at Journal of Marketing Research.
+        </li>
+        <li>
+          Feifei Jiang, Ping Tang, Donghan Wang. <span class="italic">Communication Channels and Appearance-Based Discrimination: Evidence from Covid-19 Induced Remote Teaching</span>. Under Review at Information Systems Research.
+        </li>
+      </ol>
+    </section>
+
+    <section id="work-in-progress">
+      <h2>Work in Progress</h2>
+      <ol>
+        <li>
+          Ping Tang, Jianqing Chen, Srinivasan Raghunathan. <span class="italic">Cooperation between Sharing Economy and Traditional Business: Impact of Price Regulation on the Alliance</span>.
+        </li>
+        <li>
+          Ping Tang, Jennifer Xu, Anqi Xu. <span class="italic">Impact of AI on the Online Labor Market</span>.
+        </li>
+        <li>
+          Ping Tang, Wangsheng Zhu. <span class="italic">Restrict or Embrace? Platform Strategies for Consumer-Facing AI Agents</span>.
+        </li>
+      </ol>
+    </section>
+
+    <section id="presentations">
+      <h2>Conference Presentations</h2>
+      <ol>
+        <li>Buy Online, Pickup or Deliver from Store Options: Why Would an Online Retail Platform with Third-Party Sellers Offer Them? The 3rd Annual USC Marshall Initiative on Digital Competition Digital Transformation, 2025.</li>
+        <li>Buy Online, Pickup or Deliver from Store Options: Why Would an Online Retail Platform with Third-Party Sellers Offer Them? The 17th China Summer Workshop on Information Management (CSWIM), 2024.</li>
+        <li>Store Assortment 2.0: A Comprehensive Retail Analytics Framework to Identify (Non)-Digital Products. Production and Operations Management Society (POMS), 2023.</li>
+        <li>The Role of First- and Second-Instance Showrooming on Product Assortment and Pricing Strategies of a Multi-Channel Retailer. Production and Operations Management Society (POMS), 2022.</li>
+        <li>New Retail: Implications for Channel Choices under Competition. Production and Operations Management Society (POMS), 2022.</li>
+        <li>The Effect of Customer Showrooming on Return Policy and Product Assortment for Multichannel Retailers. The International Conference on Information Systems (ICIS), Austin, Texas, 2021.</li>
+        <li>Store Assortment 2.0: A Comprehensive Retail Analytics Framework to Identify (Non)-Digital Products. Workshop on Information Systems and Economics (WISE), Austin, Texas, 2021.</li>
+        <li>New Retail: Implications for Channel Choices under Competition. INFORMS Workshop on Online Platforms and Digital Economics, 2021.</li>
+        <li>New Retail: Implications for Channel Choices under Competition. Production and Operations Management Society (POMS), 2021.</li>
+        <li>The Effect of Customer Showrooming on Return Policy and Product Assortment for Multichannel Retailers. Workshop on Information Systems and Economics (WISE), 2020.</li>
+        <li>New Retail: Implications for Channel Choices under Competition. Production and Operations Management Society (POMS), 2020.</li>
+      </ol>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <div class="subsection">
+        <h3>Instructor</h3>
+        <ul>
+          <li>Introduction to Data and Information Management, Bentley University (Fall 2023, Fall 2024, Spring 2025)</li>
+          <li>Introduction to Programming, Naveen Jindal School of Management, University of Texas at Dallas (Fall 2021)</li>
+        </ul>
+      </div>
+      <div class="subsection">
+        <h3>Teaching Assistant</h3>
+        <ul>
+          <li>Financial Technology and Blockchain</li>
+          <li>Business Analytics with R</li>
+          <li>Big Data</li>
+          <li>Information Technology for Business</li>
+          <li>System Analysis and Design</li>
+          <li>Topics in Industrial Organization</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="service">
+      <h2>Service</h2>
+      <div class="subsection">
+        <h3>Associate Editor</h3>
+        <ul>
+          <li>International Conference on Information Systems (ICIS), 2024, 2025</li>
+        </ul>
+      </div>
+      <div class="subsection">
+        <h3>Reviewer</h3>
+        <ul>
+          <li>Management Science</li>
+          <li>Information Systems Research</li>
+          <li>Management Information Systems Quarterly</li>
+          <li>Production and Operations Management</li>
+          <li>International Conference on Information Systems</li>
+          <li>Conference on Information Systems and Technology</li>
+        </ul>
+      </div>
+      <div class="subsection">
+        <h3>Other Service and Membership</h3>
+        <ul>
+          <li>Session Chair, Production and Operations Management Society (POMS), 2022</li>
+          <li>Association for Information Systems (AIS), Member, 2021–present</li>
+          <li>INFORMS, Member, 2018–present</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Programming Skills</h2>
+      <p>Mathematica, Python, Matlab, Java, R, LaTeX</p>
+      <p>Coursera Certificate: Supervised Machine Learning</p>
+      <p class="note">This HTML page is designed as a standalone faculty webpage. Keep this file in the same folder as the PDF CV and headshot image so the download button and image display work correctly.</p>
+    </section>
+  </div>
+</body>
+</html>
